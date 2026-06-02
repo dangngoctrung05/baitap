@@ -1,0 +1,255 @@
+:root {
+    --ink: #17202a;
+    --muted: #6b7280;
+    --line: #e5e7eb;
+    --soft: #f7f8fb;
+    --brand: #0f766e;
+    --brand-dark: #115e59;
+    --accent: #f59e0b;
+    --danger: #dc2626;
+}
+
+body {
+    background: var(--soft);
+    color: var(--ink);
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.site-nav {
+    background: #ffffff;
+    border-bottom: 1px solid var(--line);
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.04);
+}
+
+.navbar-brand {
+    color: var(--brand) !important;
+    font-weight: 700;
+}
+
+.nav-link {
+    color: #374151 !important;
+    font-weight: 500;
+}
+
+.page-shell {
+    padding-bottom: 48px;
+}
+
+.page-head {
+    align-items: center;
+    display: flex;
+    gap: 16px;
+    justify-content: space-between;
+    margin-bottom: 22px;
+}
+
+.page-head h1 {
+    font-size: 30px;
+    font-weight: 750;
+    margin: 0;
+}
+
+.page-head p {
+    color: var(--muted);
+    margin: 4px 0 0;
+}
+
+.btn {
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.btn-primary,
+.btn-success {
+    background: var(--brand);
+    border-color: var(--brand);
+}
+
+.btn-primary:hover,
+.btn-success:hover {
+    background: var(--brand-dark);
+    border-color: var(--brand-dark);
+}
+
+.btn-warning {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #111827;
+}
+
+.btn-danger {
+    background: var(--danger);
+    border-color: var(--danger);
+}
+
+.product-grid {
+    display: grid;
+    gap: 18px;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+}
+
+.product-card,
+.panel {
+    background: #ffffff;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.06);
+}
+
+.product-card {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.product-image {
+    aspect-ratio: 4 / 3;
+    background: #eef2f7;
+    object-fit: cover;
+    width: 100%;
+}
+
+.product-image-placeholder {
+    align-items: center;
+    aspect-ratio: 4 / 3;
+    background: linear-gradient(135deg, #e0f2f1, #f3f4f6);
+    color: var(--brand);
+    display: flex;
+    font-weight: 700;
+    justify-content: center;
+}
+
+.product-card-body {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    padding: 16px;
+}
+
+.product-card h2,
+.cart-item h2 {
+    font-size: 19px;
+    line-height: 1.35;
+    margin: 0 0 8px;
+}
+
+.product-card h2 a {
+    color: var(--ink);
+}
+
+.product-description {
+    color: var(--muted);
+    flex: 1;
+    margin-bottom: 12px;
+}
+
+.meta-row {
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: space-between;
+    margin-bottom: 14px;
+}
+
+.price {
+    color: var(--brand);
+    font-size: 18px;
+    font-weight: 750;
+}
+
+.badge-soft {
+    background: #ecfdf5;
+    border-radius: 999px;
+    color: var(--brand-dark);
+    font-size: 13px;
+    font-weight: 650;
+    padding: 5px 10px;
+}
+
+.action-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.panel {
+    padding: 22px;
+}
+
+.cart-item {
+    align-items: center;
+    border-bottom: 1px solid var(--line);
+    display: grid;
+    gap: 18px;
+    grid-template-columns: 96px 1fr 160px;
+    padding: 18px 0;
+}
+
+.cart-item:first-child {
+    padding-top: 0;
+}
+
+.cart-item:last-child {
+    border-bottom: 0;
+}
+
+.cart-thumb {
+    aspect-ratio: 1;
+    background: #eef2f7;
+    border-radius: 8px;
+    object-fit: cover;
+    width: 96px;
+}
+
+.form-control {
+    border-radius: 8px;
+}
+
+.summary-bar {
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: space-between;
+    margin-top: 18px;
+}
+
+.checkout-grid {
+    display: grid;
+    gap: 22px;
+    grid-template-columns: minmax(0, 1fr) 360px;
+}
+
+.table {
+    background: #ffffff;
+}
+
+.empty-state {
+    background: #ffffff;
+    border: 1px dashed #cbd5e1;
+    border-radius: 8px;
+    padding: 34px;
+    text-align: center;
+}
+
+.empty-state p {
+    color: var(--muted);
+}
+
+@media (max-width: 768px) {
+    .page-head,
+    .summary-bar {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .cart-item,
+    .checkout-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .cart-thumb {
+        width: 100%;
+    }
+}
